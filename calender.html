@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Calendar</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            background-color: cyan;
+        }
+    </style>
+</head>
+<body>
+    <h1>SET TODAY DATE IN BIRTHDAY AND GO DOWN TO EXPLORE SOMETING NEW!!!!</h1>
+
+
+
+    <div class="calendar-box">
+        <h2 id="day"></h2>
+        <h1 id="date"></h1>
+        <h2 id="month-year"></h2>
+    </div>
+
+    <div class="birthday-box">
+        <h3>Enter your Birthday:</h3>
+        <input type="date" id="birthday">
+        <button id="setBirthday">Add Birthday</button>
+    </div>
+
+    <div class="full-calendar" id="fullCalendar"></div>
+
+    <div id="birthdayMessage"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
